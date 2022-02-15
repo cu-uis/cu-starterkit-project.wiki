@@ -23,5 +23,32 @@ mv config/default/views.view.[VIEW NAME].yml web/modules/custom/[MODULE NAME]/co
 
 ## Managing Twig Templates Outside of the Theme
 
+The easiest way to customize the twig files you'd like to add to a specific site is to first define and development them within the site's theme, but trying to manage a single theme that included all of the Twig files are required for all the site specific customizations would be impossible. These files need to be managed within a custom module specific to that site or the featue.
 
+The example is from the cusys_online_fmp.theme.inc of the Find My Program feature developed for online.cu.edu. The files are added to the templates directory of the module.
+
+```
+ /**
+ * Implements hook_theme().
+ */
+function cusys_online_fmp_theme() {
+  return [
+    'views_view__cusys_online_fmp_all__page_1' => [
+      'base hook' => 'view',
+    ],
+    'paragraph__cusys_online_fmp_paragraph' => [
+      'base hook' => 'paragraph',
+    ],
+    'views_view__cusys_online_fmp_all__block' => [
+      'base hook' => 'view',
+    ],
+    'views_view__cusys_online_fmp_campus__block' => [
+      'base hook' => 'view',
+    ],
+    "views_view__cusys_online_fmp_degree__block" => [
+      'base hook' => 'view',
+    ],
+  ];
+}
+```
 
