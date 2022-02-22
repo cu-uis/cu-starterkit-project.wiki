@@ -1,8 +1,12 @@
 Each site managed by UIS with this upstream that requires additional modules, custom theming or configuration will need a site specific project defined. This can be done with just the Pantheon development instance, but most system projects use GitLab with a Pipeline to deploy commits and merges to the master branch of the Gitlab repository which is then deployed to the master branch of the Pantheon development instance.  The Pipeline configuration for online.cu.edu is a variation on what Pantheon's Andrew Taylor documented at https://about.gitlab.com/2019/03/26/connecting-gitlab-and-pantheon-streamline-wordpress-drupal-workflows.
 
+## Adding an Upstream to a Pantheon Organization
+
+In a production environment, Upstreams can only be added by Organization Admins, but Pantheon allows anyone to [create a free, EDU Organization for testing purposes](https://pantheon.io/docs/organizations). Once your Organization has been created, follow the [steps for adding the CU Starter Kit as an option for new sandbox sites in this Organization](https://pantheon.io/docs/create-custom-upstream#connect-repository-to-pantheon).
+
 ## Site Specific Repository
 
-https://github.com/cu-uis/cu-starterkit-project/wiki/UIS-Onboarding-for-PHP-Drupal-Developers#branch
+A local development environment and site specific repository may not be a requirement for new sites using the CU Starter Kit upstream in the future, but the current upstream is just a starting point that saves developers time reconfiguring the same features for every site. [The sites managed by UIS that use the CU Starter Kit all extend it using DDEV and GitLab Pipelines](https://github.com/cu-uis/cu-starterkit-project/wiki/UIS-Onboarding-for-PHP-Drupal-Developers), but the same functionality can be found in Lando and GitHub or the Acquia Cloud IDE and [Cloud Pipelines](https://docs.acquia.com/cloud-platform/pipelines/). 
 
 ## Preparing to Make Changes to the Upstream
 
