@@ -29,7 +29,8 @@ composer.lock
 
 This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
-When setting up your local you may run into Composer Memory issues so you can use: `COMPOSER_MEMORY_LIMIT=-1 composer install`
+When setting up your local you may run into Composer Memory issues so you can use:
+`COMPOSER_MEMORY_LIMIT=-1 composer install`
 
 ## Updating Core with Dependencies
 
