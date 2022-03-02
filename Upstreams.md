@@ -29,6 +29,8 @@ composer.lock
 
 This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
+When setting up your local you may run into Composer Memory issues so you can use: `COMPOSER_MEMORY_LIMIT=-1 composer install`
+
 ## Updating Core with Dependencies
 
 In most cases, the recommended/supported version of Drupal core will automatically be applied to any sites using the upstream. There are cases where you don't want sites moving to that version like when not all contrib dependencies are compatible with a major core version update like 9.3.0. In that case, we want to keep the sites using 9.2.10.
