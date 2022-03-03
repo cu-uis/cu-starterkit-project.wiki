@@ -2,4 +2,14 @@ Currently the CU Starter Kit does not include a default Install Profile like CU 
 
 ## Simple Style Guide
 
+To see the equivalent of https://online.cu.edu/simple-styleguide on your own site, follow these steps.
+ 
+1. Enable Twig Tweaks (required for cusys_barrio)
+1. Enable cusys_barrio and cusys_claro in admin/appearance
+1. Set cusys_barrio as the default theme
+1. Set cusys_claro as the admin theme
+1. Enable CU Styleguide
+1. Go to https://[YOURS-SITE]/simple-styleguide
+
 ## Layout Paragraphs
+
