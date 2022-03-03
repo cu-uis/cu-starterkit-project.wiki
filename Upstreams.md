@@ -56,4 +56,11 @@ In https://pantheon.io/docs/integrated-composer#how-to-add-dependencies-to-your-
 
 When adding or updating a dependency in the CU Starter Kit upstream using `composer require drupal/pkg-name --no-update`, our recommended process is to immediately test the build by running `composer clearcache`, deleting the composer.lock at the project root and re-running `composer.install`. This will force Composer to attempt to resolve any changes to custom repositories, flag any dependency conflicts and attempt to re-apply any patches to the current dependency version.
 
-## Using a Module Version that is Different from the Upstream
+## Troubleshooting Composer While Working with an Upstream
+
+1. **Problem:** Composer still doesn’t acknowledge that changes have been made to the that to the upstream-configuration/composer.json after running `composer clearcache`.
+ **Solution:** Delete the composer.lock and rerun composer install
+2.  **Problem:** Composer exhausts available memory trying to resolve dependencies. This happens less often with Composer 2, but when Composer is trying to evaluate a large project with dozens of dependencies... and dependencies or dependecies... in multiple composer.json files, it is more likely to happen
+ **Solution:** Run `COMPOSER_MEMORY_LIMIT=-1 composer install`
+
+## Using a Version of Drupal Core or a Module that is Different from the Upstream
