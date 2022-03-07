@@ -187,8 +187,8 @@ For the initial setup of the project, please be sure you have installed the nece
      * We also recommend adding the following to the end of your file as well:
 ```// Change kint max_depth setting.
 if (class_exists('Kint')) {
-    // Set the max_depth to prevent out-of-memory.
-    \Kint::$max_depth = 6;
+    // Set the depth_limit to prevent out-of-memory.
+    \Kint::$depth_limit = 6;
 }
 
 // WebP - https://www.drupal.org/project/webp/issues/3186383
