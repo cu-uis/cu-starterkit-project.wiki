@@ -19,7 +19,7 @@ Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field
 * In structure view -> Paragraph types, the module provides two types: *content_wysiwyg* and *layout_cu_systems*.
 * The WYSIWYG paragraph type is available to use in content types when either the *Text formated, long* or *Text formatted, long with summary* field types are set.
 
-### Enabling the WYSIWYG editor in a content type
+### Enabling the WYSIWYG Editor in a Content Type
 
 1. Edit or create a content type.
 1. Choose the Manage fields operation.
