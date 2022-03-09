@@ -11,7 +11,7 @@ To see the equivalent of https://online.cu.edu/simple-styleguide on your own sit
 1. Enable CU Styleguide
 1. Go to https://[YOURS-SITE]/simple-styleguide
 
-## CU Layout Paragraphs
+## Layout Paragraphs
 
 Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field type and a layout type that can be added to content types.
 
