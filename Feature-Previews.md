@@ -13,11 +13,11 @@ To see the equivalent of https://online.cu.edu/simple-styleguide on your own sit
 
 ## CU Layout Paragraphs
 
-Enabling the CU Layout Paragraphs module makes available a wysiwyg enabled field type and a layout type that can be added to content types.
+Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field type and a layout type that can be added to content types.
 
 * Enable CU Layout Paragraphs (dependencies: Layout Paragraphs, Paragraphs, Entity Reference Revisions, Field, File, Layout Discovery).
 * In structure view -> Paragraph types, the module provides two types: *content_wysiwyg* and *layout_cu_systems*.
-* The wysiwyg paragraph type is availble to use in content types when either the *Text formated, long* or *Text formatted, long with summary* field types are set.
+* The WYSIWYG paragraph type is available to use in content types when either the *Text formated, long* or *Text formatted, long with summary* field types are set.
 
 ### Enabling the WYSIWYG editor in a content type
 
