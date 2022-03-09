@@ -11,5 +11,22 @@ To see the equivalent of https://online.cu.edu/simple-styleguide on your own sit
 1. Enable CU Styleguide
 1. Go to https://[YOURS-SITE]/simple-styleguide
 
-## Layout Paragraphs
+## CU Layout Paragraphs
+
+Enabling the CU Layout Paragraphs module makes available a wysiwyg enabled field type and a layout type that can be added to content types.
+
+* Enable CU Layout Paragraphs (dependencies: Layout Paragraphs, Paragraphs, Entity Reference Revisions, Field, File, Layout Discovery).
+* In structure view -> Paragraph types, the module provides two types: *content_wysiwyg* and *layout_cu_systems*.
+* The wysiwyg paragraph type is availble to use in content types when either the *Text formated, long* or *Text formatted, long with summary* field types are set.
+
+### Enabling the WYSIWYG editor in a content type
+
+1. Edit or create a content type.
+1. Choose the Manage fields operation.
+1. Add Field -> In the dropdown choose either *Text formatted, long* or *Text formatted long with summary*.
+1. Provide a label for the field, save and continue.
+1. Set allowed number of vaules - set to default limited | 1.
+1. Save field settings.
+1. Go to content -> Add content, choose the type you would like to add.
+1. The WYSIWYG enabled field(s) for your type are available for adding content.
 
