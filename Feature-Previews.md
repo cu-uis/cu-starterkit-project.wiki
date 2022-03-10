@@ -21,7 +21,7 @@ Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field
 ### Enabling the Paragraphs Content WYSIWYG Editor in a Content Type
 
 1. Edit or create a content type.
-1. Choose the Manage fields operation.
+1. Choose the manage fields operation.
 1. Add Field -> In the field type dropdown, select under *Reference Revisions -> Paragraph*.
 1. Provide a label for the field, save and continue.
 1. Set *type of item to reference* to *paragraph*.
