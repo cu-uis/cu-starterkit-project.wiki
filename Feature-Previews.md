@@ -17,16 +17,17 @@ Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field
 
 * Enable CU Layout Paragraphs (dependencies: Layout Paragraphs, Paragraphs, Entity Reference Revisions, Field, File, Layout Discovery).
 * In structure view -> Paragraph types, the module provides two types: *content_wysiwyg* and *layout_cu_systems*.
-* The WYSIWYG paragraph type is available to use in content types when either the *Text formated, long* or *Text formatted, long with summary* field types are set.
 
-### Enabling the WYSIWYG Editor in a Content Type
+### Enabling the Paragraphs Content WYSIWYG Editor in a Content Type
 
 1. Edit or create a content type.
 1. Choose the Manage fields operation.
-1. Add Field -> In the dropdown choose either *Text formatted, long* or *Text formatted long with summary*.
+1. Add Field -> In the field type dropdown, select under *Reference Revisions -> Paragraph*.
 1. Provide a label for the field, save and continue.
-1. Set allowed number of vaules - set to default limited | 1.
-1. Save field settings.
-1. Go to content -> Add content, choose the type you would like to add.
-1. The WYSIWYG enabled field(s) for your type are available for adding content.
+1. Set *type of item to reference* to *paragraph*.
+1. Set *allowed number of values* to *Limited | 1* and save the field settings.
+1. Edit the field and set the *reference type* to include *Content: WYSIWYG*.
+1. Edit both *manage form display* and *manage display* and set the *widget* and *format* to *layout paragraphs*.
+1. Go to content -> Add content, choose the content type to add.
+1. The WYSIWYG enabled field(s) for the content present a popup with the WYSIWYG editor.
 
