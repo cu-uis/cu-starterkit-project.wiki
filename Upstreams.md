@@ -1,3 +1,5 @@
+![Diagram show flow of code when using the CU Starter Kit Upstream. Steps are described in the page](https://raw.githubusercontent.com/wiki/cu-uis/cu-starterkit-project/images/ode_code_flow2.png)
+
 Each site managed by UIS with this upstream that requires additional modules, custom theming or configuration will need a site specific project defined. This can be done with just the Pantheon development instance, but most system projects use GitLab with a Pipeline to deploy commits and merges to the master branch of the Gitlab repository which is then deployed to the master branch of the Pantheon development instance.  The Pipeline configuration for online.cu.edu is a variation on what Pantheon's Andrew Taylor documented at https://about.gitlab.com/2019/03/26/connecting-gitlab-and-pantheon-streamline-wordpress-drupal-workflows.
 
 ## Adding an Upstream to a Pantheon Organization
