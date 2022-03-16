@@ -31,8 +31,34 @@ composer.lock
 
 This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
-When setting up your local you may run into Composer Memory issues so you can use:
-`COMPOSER_MEMORY_LIMIT=-1 composer install`
+Adding Git Remotes
+
+The same local git repository can be used to synchronize code with GitLab, Pantheon and GitHub by adding multiple remotes. In most cases the origin remote will be Pantheon, but when using a more complicated workflow the origin could be GitLab. In that use case, adding remotes for GitHub and Pantheon will allow you to push changes to the Upstream or a Multidev instance.
+
+`git add remote pantheon ssh://codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603@codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603.drush.in:2222/~/repository.git`
+
+`git add remote github git@github.com:cu-uis/cu-starterkit-project.git`
+
+Testing a Change on a Multidev WITHOUT committing it to the Upstream or project specific repo first.
+
+1. Create a Multidev instance cloning it from dev, test or live.
+1. Run `git fetch --all`. Depending on the number of new branches in the remotes, you could see more information, but it will include something like...
+```
+Fetching origin
+Fetching pantheon
+remote: Counting objects: 1, done.
+remote: Total 1 (delta 0), reused 0 (delta 0)
+Unpacking objects: 100% (1/1), done.
+From ssh://codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603.drush.in:2222/~/repository
+ * [new branch]      938-lpv2            -> pantheon/938-lpv2
+ * [new tag]         pantheon_938-lpv2_1 -> pantheon_938-lpv2_1
+```
+1. `git checkout -t pantheon/938-lpv2`
+1. MAKE CHANGES to root level, project composer.json and rerun composer install or composer update --lock
+1. `git add composer.*` (to add composer.json and composer.lock)
+1. `git commit -m "unpinning drupal/core to allow update to 9.3.8"`
+1. git push pantheon 938-lpv2
+
 
 ## Updating Core with Dependencies
 
