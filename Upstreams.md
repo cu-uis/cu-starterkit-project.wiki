@@ -57,7 +57,7 @@ From ssh://codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603.drush.in:2222/~/r
 1. MAKE CHANGES to root level, project composer.json and rerun composer install or composer update --lock
 1. `git add composer.*` (to add composer.json and composer.lock)
 1. `git commit -m "unpinning drupal/core to allow update to 9.3.8"`
-1. git push pantheon 938-lpv2
+1. `git push pantheon 938-lpv2`
 
 
 ## Updating Core with Dependencies
