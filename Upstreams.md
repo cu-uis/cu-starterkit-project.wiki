@@ -35,9 +35,9 @@ Adding Git Remotes
 
 The same local git repository can be used to synchronize code with GitLab, Pantheon and GitHub by adding multiple remotes. In most cases the origin remote will be Pantheon, but when using a more complicated workflow the origin could be GitLab. In that use case, adding remotes for GitHub and Pantheon will allow you to push changes to the Upstream or a Multidev instance.
 
-`git add remote pantheon ssh://codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603@codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603.drush.in:2222/~/repository.git`
+`git remote add pantheon ssh://codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603@codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603.drush.in:2222/~/repository.git`
 
-`git add remote github git@github.com:cu-uis/cu-starterkit-project.git`
+`git remote add github git@github.com:cu-uis/cu-starterkit-project.git`
 
 Testing a Change on a Multidev WITHOUT committing it to the Upstream or project specific repo first.
 
