@@ -64,13 +64,13 @@ From ssh://codeserver.dev.afba1bef-c07f-4e0b-ace7-496917014603.drush.in:2222/~/r
 
 ### Capturing Autopilot Updates
 
-Ensure the Pantheon Autopilot updates have been applied. 
+Ensure the Pantheon Autopilot updates have been applied, through the Pantheon UI for Dev. 
 
 1. `git checkout master`
 2. `git fetch`
 3. `git pull`
 4. `git checkout -b 123-m`
-5. `git pull pantheon/master
+5. `git pull pantheon/master`
 6. `git commit -am "Upstream updates."`
 7. `git push --set-upstream origin 123-m`
 8. Create Merge Request in Gitlab and double check it has all the Autopilot commits.
