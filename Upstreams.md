@@ -70,12 +70,11 @@ Ensure the Pantheon Autopilot updates have been applied, through the Pantheon UI
 2. `git fetch`
 3. `git pull`
 4. `git checkout -b 123-m`
-5. `git pull pantheon/master`
-6. `git commit -am "Upstream updates."`
-7. `git push --set-upstream origin 123-m`
-8. Create Merge Request in Gitlab and double check it has all the Autopilot commits.
-9. Merge the request.
-10. Check pantheon Dev to ensure the merge was successful and there are no more Autopilot updates.
+5. `git pull pantheon master`
+6. `git push --set-upstream origin 123-m`
+7. Create Merge Request in Gitlab and double check it has all the Autopilot commits.
+8. Merge the request.
+9. Check pantheon Dev to ensure the merge was successful and there are no more Autopilot updates.
 
 
 ## Updating Core with Dependencies
