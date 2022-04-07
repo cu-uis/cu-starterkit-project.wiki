@@ -82,7 +82,7 @@ Ensure the Pantheon Autopilot updates have been applied, through the Pantheon UI
 In most cases, the recommended/supported version of Drupal core will automatically be applied to any sites using the upstream. There are cases where you don't want sites moving to that version like when not all contrib dependencies are compatible with a major core version update like 9.3.0. In that case, we want to keep the sites using 9.2.10.
 
 Pinning Core to a Specific Version:
-1. in the upstream project `cd drupal-recommended`
+1. in the upstream project `cd upstream-configuration`
 1. Use `composer update drupal/core "drupal/core-*" --with-all-dependencies`
 1. Commit the updates to the /upstream-configuration/composer.json 
 1. Push the changes to master (or create a branch and merge to master)
