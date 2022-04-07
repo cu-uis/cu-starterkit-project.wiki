@@ -99,7 +99,7 @@ In https://pantheon.io/docs/integrated-composer#how-to-add-dependencies-to-your-
 1. Patches - cweagans/composer-patches will only process patches included in the root. The work around for this is to declare (an external patch file in the root that exists in the upstream-configuration)[https://github.com/cweagans/composer-patches#using-an-external-patch-file]. 
 1. Composer Does NOT Recognize Changes in upstream-configuration/composer.json - [Pantheon recommends changing the version number of force an update](https://pantheon.io/docs/integrated-composer#how-to-add-dependencies-to-your-upstream). 
 
-When adding or updating a dependency in the CU Starter Kit upstream using `composer require drupal/pkg-name --no-update`, our recommended process is to immediately test the build by running `composer clearcache`, deleting the composer.lock at the project root and re-running `composer.install`. This will force Composer to attempt to resolve any changes to custom repositories, flag any dependency conflicts and attempt to re-apply any patches to the current dependency version.
+When adding or updating a dependency in the CU Starter Kit upstream using `composer require drupal/pkg-name --no-update`, our recommended process is to immediately test the build by running `composer clearcache`, deleting the composer.lock at the project root and re-running `composer install`. This will force Composer to attempt to resolve any changes to custom repositories, flag any dependency conflicts and attempt to re-apply any patches to the current dependency version.
 
 ## Troubleshooting Composer While Working with an Upstream
 
