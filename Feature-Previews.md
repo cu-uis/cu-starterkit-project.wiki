@@ -13,10 +13,15 @@ To see the equivalent of https://online.cu.edu/simple-styleguide on your own sit
 
 ## Layout Paragraphs
 
-Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field type and a layout type that can be added to content types.
+Enabling the CU Layout Paragraphs Bundle makes available a layout paragraph type along with several for common content patterns, that can be added to content types.
 
 * Enable CU Layout Paragraphs (dependencies: Layout Paragraphs, Paragraphs, Entity Reference Revisions, Field, File, Layout Discovery).
-* In structure view -> Paragraph types, the module provides two types: *content_wysiwyg* and *layout_cu_systems*.
+* In structure view -> Paragraph types, the module provides the following Paragraph Types: 
+  * Layout: provides different layout options for your content(one/two/three columns)
+  * WYSIWYG: a rich text editor field utilizing Drupal CKEditor
+  * View Reference: Allows selection of a reference view for display
+
+
 
 ### Enabling the Paragraphs Content WYSIWYG Editor in a Content Type
 
@@ -31,3 +36,11 @@ Enabling the CU Layout Paragraphs module makes available a WYSIWYG enabled field
 1. Go to content -> Add content, choose the content type to add.
 1. The WYSIWYG enabled field(s) for the content present a popup with the WYSIWYG editor.
 
+
+## Content Bundle
+
+Enabling the CU Content Bundle adds defaults for Formats and Editors and the LinkIt plugin.
+
+## Media Bundle
+
+Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsive Images.
