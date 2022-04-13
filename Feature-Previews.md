@@ -43,4 +43,4 @@ Enabling the CU Content Bundle adds defaults for Formats and Editors and the Lin
 
 ## Media Bundle
 
-Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsive Images.
+Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsive Images. It also adds permissions for base roles.
