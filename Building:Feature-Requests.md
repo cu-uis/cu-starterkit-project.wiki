@@ -1,4 +1,4 @@
-Anyone can request a feature be added to the CU Starter Kit project. 
+Anyone building a site on the CU Starter Kit project is welcome to suggest improvements to existing feature or completely new features using the Feature Request issue type in GitHub.  
 
 1. [Download Adobe XD Template ](https://github.com/cu-uis/cu-starterkit-project/wiki/files/cusys_barrio_bootstrap_request_template.xd)
 2. Mock up the visual appearance of the feature in desktop, tablet and mobile
