@@ -14,6 +14,8 @@ Every change to the core Drupal CMS now requires 28,361 to pass. Mature contribu
 
 Currently we are only running a basic Composer Build Check as a GitHub Action. This testing only confirms the the project can be built without error. It doesn't test if the features are working.
 
+[![PHP Composer](https://github.com/cu-uis/cu-starterkit-project/workflows/ComposerBuildCheck/badge.svg)](https://github.com/cu-uis/cu-starterkit-project/actions/workflows/php.yml)
+
 ## Pantheon
 
 Pantheon offers Visual Regression Testing (VRT) through its Auto Pilot service. This service creates a clone of the existing dev instance of a site, applies any Upstream or Composer Dependency updates to the code, takes screenshots of specific URLs we've defined and then compares the before and after images. The the amount of change is within the configured threshold, the updates are automatically deployed.
