@@ -32,3 +32,15 @@ If the VRT exceed the threshold for differences because of changes to the code, 
 
 ## Pingdom
 
+Pingdom is a SolarWinds service that is best known for its uptime monitoring, but it can also do Transaction Monitoring. This monitoring runs through the steps of a recording or scripted check at the frequency configured. The dashboard for monitoring and resolving failed checks is the same regardless of check type.
+
+![Pingdom UI showing 2 monitors. One Recording and one Script.](https://raw.githubusercontent.com/wiki/cu-uis/cu-starterkit-project/images/testing_pingdom_test_types.png)
+
+Recorded checks are created using the same [WPM Recorder](https://documentation.solarwinds.com/en/success_center/wpm/content/wpm-create-a-recording.htm) UIS uses for Web Performance Monitoring (WPM) service. These can be created by anyone familiar with the steps needed to test specific functionality.
+
+![WPM Recorder UI](https://raw.githubusercontent.com/wiki/cu-uis/cu-starterkit-project/images/testing_pingdom_wpm_recorder.png)
+
+Scripted checks require a basic understanding of the DOM elements used in an application as well as the naming conventions used for mobile, desktop or tablet only elements. The tool for building the checks will prompt the check builder with options and DOM element names from the HTML of the URL used in the first step of the check.
+
+![UI for creating a script check in Pingdom](https://raw.githubusercontent.com/wiki/cu-uis/cu-starterkit-project/images/testing_pingdom_script_test.png)
+
