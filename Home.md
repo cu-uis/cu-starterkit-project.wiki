@@ -2,7 +2,7 @@ The CU Starter Kit project is currently under development. It is being used as t
 
 The upstream includes a default configuration making it easier to configure Drupal sites on Pantheon with similar roles and editor experience that meet CU's brand, security and accessibility requirements, but the same codebase can also be deployed on another host (ie. Acquia or on-prem) that meets [Drupal's requirements](https://www.drupal.org/docs/system-requirements/php-requirements).
 
-This Wiki is divided into 4 sections; Building, Developing, Hosting and Testing.
+This Wiki is divided into 4 sections; [Building](https://github.com/cu-uis/cu-starterkit-project/wiki/Building:A-Better-Way-to-Start-and-Manage-CU-Websites), [Developing](https://github.com/cu-uis/cu-starterkit-project/wiki/Developing:An-Example-of-Best-Practices-for-Reusable-Code), Hosting and Testing.
 
 
 
