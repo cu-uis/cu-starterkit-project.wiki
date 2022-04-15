@@ -1,0 +1,1 @@
+The primary goal of the CU Starter Kit is to provide many of the features most CU websites need so that developers can save time starting new sites. A secondary goal is to leverage the time and effort required to maintain the security updates and test features for a single site so it can be scaled to apply to several sites. 
