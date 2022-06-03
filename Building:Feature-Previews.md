@@ -44,3 +44,66 @@ Enabling the CU Content Bundle adds defaults for Formats and Editors and the Lin
 ## Media Bundle
 
 Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsive Images. It also adds permissions for base roles.
+
+## Theming
+
+This section will cover installing, configuring and sub-theming for the project.
+
+### CU Base
+
+#### Installation
+
+This will cover the installation the CU Base theme.
+
+1. Enable the Theme by navigating to the Appearance page on your site, which is located at `admin/appearance`
+2. Configure the theme by navigating to the theme settings page, which is located at `admin/appearance/settings/cu_base`
+
+#### Configuration
+
+This will walk you through the configuration of the base theme. Configure the theme by navigating to the theme settings page, which is located at `admin/appearance/settings/cu_base`
+
+Bootstrap Settings:
+
+* Layout
+  * Container
+  * Region
+  * Sidebar Position
+  * Sidebar First Layout
+  * Sidebar Second Layout
+* Components
+  * Node
+  * Buttons
+  * Images
+  * Navbar Structure
+  * Navbar Behavior
+  * Tabs (Local Tasks)
+  * Messages
+* Affix
+  * Affix Navbar Top
+  * Affix Navbar
+  * Affix Sidebar First
+  * Affix Sidebar Second
+* Scroll Spy
+* Fonts & Icons
+  * Fonts
+    1. Select "Roboto Condensed, Roboto"
+  * Bootstrap Icons
+  * Icons
+* Colors
+  * System Messages
+  * Tables
+* Page Element Display
+* Logo Image
+* Favicon
+* Load Library
+  1. Select "CDN"
+
+#### Sub-theming
+
+### Admin Base
+
+#### Installation
+
+#### Configuration
+
+#### Sub-theming
