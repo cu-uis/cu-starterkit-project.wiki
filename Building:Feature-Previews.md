@@ -86,7 +86,7 @@ Bootstrap Settings:
 * Scroll Spy
 * Fonts & Icons
   * Fonts
-    1. Select "Roboto Condensed, Roboto"
+    * Select "Roboto Condensed, Roboto"
   * Bootstrap Icons
   * Icons
 * Colors
@@ -96,7 +96,7 @@ Bootstrap Settings:
 * Logo Image
 * Favicon
 * Load Library
-  1. Select "CDN"
+  * Select "CDN"
 
 #### Sub-theming
 
