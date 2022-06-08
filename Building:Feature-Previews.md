@@ -51,6 +51,8 @@ This section will cover installing, configuring and sub-theming for the project.
 
 ### CU Base
 
+The CU Base theme is based on the [Bootstrap Barrio](https://www.drupal.org/docs/contributed-themes/barrio-bootstrap-45-drupal-89-theme) theme, which is following the "so far" defined Drupal 10 theming practices.
+
 #### Installation
 
 This will cover the installation the CU Base theme.
