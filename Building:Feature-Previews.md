@@ -49,13 +49,11 @@ Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsi
 
 This section will cover installing, configuring and sub-theming for the project.
 
-### CU Base
-
 The CU Base theme is based on the [Bootstrap Barrio](https://www.drupal.org/docs/contributed-themes/barrio-bootstrap-45-drupal-89-theme) theme, which is following the "so far" defined Drupal 10 theming practices. This means that it is a snapshot of the theme at the time of creation. Currently it is set to the 5.5.4 release, which will need to be manually updated with new releases.
 
 This theme is a backbone type theme, which does not need to be installed but is automatically installed for a sub-theme. To theme your site you will either need to select one of our predefined themes or follow the sub-theming instructions below. The theme also utilizes the CU Bundles modules: Content, Media, Layout Paragraphs, Style-guide.
 
-#### Sub-theming
+### Sub-theming
 
 CU Base ships with a standard sub-theme starter kit located on the sub-theme folder. You can choose one of our predefined themes or use the starter kit to create a new one.
 
@@ -63,7 +61,7 @@ Predefined themes:
 * CU General - generalized theme primarily for informational sites
   * CU Bundles - Content, Media, Layout Paragraphs, Styleguide
 
-##### Creation - By Script
+#### Creation - By Script
 
 You will need to copy/clone the [CU Base](https://github.com/cu-uis/cu_base) theme locally or from the [CU Starter Kit](https://github.com/cu-uis/cu-starterkit-project) repository. Then run the sub-theme script with the following commands:
 ```
