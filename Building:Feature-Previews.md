@@ -45,6 +45,7 @@ Enabling the CU Content Bundle adds defaults for Formats and Editors and the Lin
 
 Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsive Images. It also adds permissions for base roles.
 
+
 ## Theming
 
 This section will cover installing, configuring and sub-theming for the project.
@@ -71,6 +72,14 @@ chmod +x scripts/create_subtheme.sh
 # Run script with interactive prompts.
 ./scripts/create_subtheme.sh
 ```
+
+After generating your sub-theme, you need to do the following to complete the setup:
+1. Remove the  `.EXAMPLE` extension from your `yourname.info.yml` file.
+2. Edit the file yourname.info.yml
+  * Update the Name and Description within `.info.yml` to match your needs.
+3. Edit /config/schema/yourname.schema.yml
+  * Update label
+4. 
 
 1. Enable the Theme by navigating to the Appearance page on your site, which is located at `admin/appearance`
 2. Configure the theme by navigating to the theme settings page, which is located at `admin/appearance/settings/cu_base`
