@@ -105,7 +105,13 @@ When adding or updating a dependency in the CU Starter Kit upstream using `compo
 
 1. **Problem:** Composer still doesn’t acknowledge that changes have been made to the that to the upstream-configuration/composer.json after running `composer clearcache`.
  **Solution:** Delete the composer.lock and rerun composer install
-2.  **Problem:** Composer exhausts available memory trying to resolve dependencies. This happens less often with Composer 2, but when Composer is trying to evaluate a large project with dozens of dependencies... and dependencies or dependecies... in multiple composer.json files, it is more likely to happen
+2.  **Problem:** Composer exhausts available memory trying to resolve dependencies. This happens less often with Composer 2, but when Composer is trying to evaluate a large project with dozens of dependencies... and dependencies or dependencies... in multiple composer.json files, it is more likely to happen
  **Solution:** Run `COMPOSER_MEMORY_LIMIT=-1 composer install`
 
 ## Using a Version of Drupal Core or a Module that is Different from the Upstream
+
+Normally Composer dependencies are added as the current version or later. If the current recommended release of Webform is 6.1.3, Drupal.org will recommend adding it with `composer require 'drupal/webform:^6.1`. This will add the supported version of Webform as long as it is greater than 6.1.0. It will also allow adding version 6.2.0 when that becomes the supported version because 6.2.0 is greater than 6.1.
+
+Because the composer dependencies are split between the root, project level composer.json and the upstream-configuration/composer.json, the versions in the these files must be compatible. If the upstream is pinned to a specific version or only allows a [version range](https://getcomposer.org/doc/articles/versions.md#version-range) like >=1.0 <2.0 and the project level composer.json tries to add 2.1.0, Composer will fail on the install because a compatible version of the dependencies that meets both requirements cannot be found.
+
+In general, we should try to only use greater than dependencies in the upstream. Pinning to specific version can be necessary when dealing with a bug or requiring a patch, but we should try to unpin those as quickly as possible.
