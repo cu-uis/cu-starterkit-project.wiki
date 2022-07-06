@@ -147,7 +147,7 @@ Bootstrap Settings:
   [ ] Fluid container
   * Region
     * Top Header
-      [ ] Clean wrapper
+      * [ ] Clean wrapper
       * Classes
         * row
   * Sidebar Position
