@@ -144,7 +144,12 @@ Bootstrap Settings:
 
 * Layout
   * Container
+  [ ] Fluid container
   * Region
+    * Top Header
+      [ ] Clean wrapper
+      * Classes
+        * row
   * Sidebar Position
   * Sidebar First Layout
   * Sidebar Second Layout
