@@ -146,10 +146,78 @@ Bootstrap Settings:
   * Container
   [ ] Fluid container
   * Region
+    * Top header
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Top header form
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Header
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Header form
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Primary menu
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Secondary menu
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Page top
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Page bottom
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Hero
+      * [x] Clean wrapper
+      * Classes: ''
+    * Highlighted
+      * [x] Clean wrapper
+      * Classes: ''
     * Top Header
       * [ ] Clean wrapper
-      * Classes
-        * row
+      * Classes: 'row'
+    * Featured top
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Breadcrumb
+      * [x] Clean wrapper
+      * Classes: ''
+    * Content
+      * [x] Clean wrapper
+      * Classes: ''
+    * Sidebar first
+      * [x] Clean wrapper
+      * Classes: ''
+    * Sidebar second
+      * [x] Clean wrapper
+      * Classes: ''
+    * Featured bottom first
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Featured bottom second
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Featured bottom third
+      * [ ] Clean wrapper
+      * Classes: 'row'
+    * Footer first
+      * [ ] Clean wrapper
+      * Classes: 'col-3'
+    * Footer second
+      * [ ] Clean wrapper
+      * Classes: 'col-3'
+    * Footer third
+      * [ ] Clean wrapper
+      * Classes: 'col-3'
+    * Footer fourth
+      * [ ] Clean wrapper
+      * Classes: 'col-3'
+    * Footer fifth
+      * [ ] Clean wrapper
+      * Classes: 'row bg-dark'
   * Sidebar Position
   * Sidebar First Layout
   * Sidebar Second Layout
