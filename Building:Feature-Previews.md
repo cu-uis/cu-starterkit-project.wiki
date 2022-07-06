@@ -62,18 +62,18 @@ The following is the recommended Block configuration for CU Base and a good star
 
 * Top header
   * Site Branding
-    [x] Site logo
-    [ ] Site name
-    [ ] Site slogan
+    * [x] Site logo
+    * [ ] Site name
+    * [ ] Site slogan
 * Top header form
   * Search form (narrow)
   * Help
   * User account menu (disabled)
 * Header
   * Site Branding
-    [ ] Site logo
-    [x] Site name
-    [x] Site slogan
+    * [ ] Site logo
+    * [x] Site name
+    * [x] Site slogan
 * Header form
 * Primary menu
   * Main Navigation
