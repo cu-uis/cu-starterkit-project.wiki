@@ -54,7 +54,27 @@ The CU Base theme is based on the [Bootstrap Barrio](https://www.drupal.org/docs
 
 This theme is a backbone type theme, which does not need to be installed but is automatically installed for a sub-theme. The CU Base theme is a UIS site theme that has basic CU branding elements. To theme your site you will either need to select one of our predefined themes or follow the sub-theming instructions below. The theme also utilizes the CU Bundles modules: Content, Media, Layout Paragraphs, Style-guide.
 
-CU Base settings without a sub-theme should use the configuration described in the sub-theming below.
+CU Base settings without a sub-theme should have configuration settings set for Base UIS theme.
+
+### Block/Region Setup
+
+The following is the recommended Block configuration for CU Base and a good starting point for sub-themes.
+
+* Top header
+  * Site Branding
+    * [x] Site logo
+    * [ ] Site name
+    * [ ] Site slogan
+* Top header form
+  * Search form (narrow)
+  * Help
+  * User account menu (disabled)
+* Header
+  * Site Branding
+    * [ ] Site logo
+    * [x] Site name
+    * [x] Site slogan
+* Header form
 
 ### Sub-theming
 
