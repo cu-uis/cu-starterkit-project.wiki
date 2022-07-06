@@ -62,21 +62,51 @@ The following is the recommended Block configuration for CU Base and a good star
 
 * Top header
   * Site Branding
-    * [x] Site logo
-    * [ ] Site name
-    * [ ] Site slogan
+    [x] Site logo
+    [ ] Site name
+    [ ] Site slogan
 * Top header form
   * Search form (narrow)
   * Help
   * User account menu (disabled)
 * Header
   * Site Branding
-    * [ ] Site logo
-    * [x] Site name
-    * [x] Site slogan
+    [ ] Site logo
+    [x] Site name
+    [x] Site slogan
 * Header form
+* Primary menu
+  * Main Navigation
+* Secondary menu
+  * Secondary Menu (or whatever secondary menu you make)
+* Hero
+  * Page Title
+* Highlighted
+  * Primary admin actions
+  * Status messages
+  * Primary tabs
+  * Secondary tabs
+* Featured top
+* Breadcrumb
+  * Breadcrumbs
+* Content
+  * Main page content
+* Sidebar first
+* Sidebar second
+* Featured bottom first
+* Featured bottom second
+* Featured bottom third
+* Footer first
+* Footer second
+* Footer third
+* Footer fourth
+* Footer fifth
+  * Powered by Drupal (disabled)
+  * RSS feed (disabled)
 
 ### Sub-theming
+
+_**STILL IN DEVELOPMENT** - needs install configured with new settings_
 
 CU Base ships with a standard sub-theme starter kit located on the sub-theme folder. You can choose one of our predefined themes or use the starter kit to create a new one.
 
