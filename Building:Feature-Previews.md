@@ -52,7 +52,9 @@ This section will cover installing, configuring and sub-theming for the project.
 
 The CU Base theme is based on the [Bootstrap Barrio](https://www.drupal.org/docs/contributed-themes/barrio-bootstrap-45-drupal-89-theme) theme, which is following the "so far" defined Drupal 10 theming practices. This means that it is a snapshot of the theme at the time of creation. Currently it is set to the 5.5.4 release, which will need to be manually updated with new releases.
 
-This theme is a backbone type theme, which does not need to be installed but is automatically installed for a sub-theme. To theme your site you will either need to select one of our predefined themes or follow the sub-theming instructions below. The theme also utilizes the CU Bundles modules: Content, Media, Layout Paragraphs, Style-guide.
+This theme is a backbone type theme, which does not need to be installed but is automatically installed for a sub-theme. The CU Base theme is a UIS site theme that has basic CU branding elements. To theme your site you will either need to select one of our predefined themes or follow the sub-theming instructions below. The theme also utilizes the CU Bundles modules: Content, Media, Layout Paragraphs, Style-guide.
+
+CU Base settings without a sub-theme should use the configuration described in the sub-theming below.
 
 ### Sub-theming
 
