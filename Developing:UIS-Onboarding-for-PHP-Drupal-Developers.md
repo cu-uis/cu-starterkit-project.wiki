@@ -279,7 +279,24 @@ This activity shows up on the [University of Colorado Organization Page on Drupa
   * https://www.cu.edu/brand-and-identity-guidelines
   * https://www.cu.edu/brand-and-identity-guidelines/campus-branding-sites
 
-### Barrio and Bootstrap 5
+### Barrio, Bootstrap 5 and Sub-themes
 
 The CU sites developed by ArcheType 5 still use a gulp process to generate CSS from SASS. That is documented at https://gitlab.cu.edu/ode/online-cu/-/wikis/Theming. New D9 builds use Barrio sub-themes. The D9 Barrio sub-theme and includes `drupal/simple_styleguide` module to [generate the bootstrap components and patterns](https://github.com/cu-uis/cu-starterkit-project/wiki/Building:Feature-Previews#simple-style-guide).
 
+Very few sites will be able to use the cu_base theme directly. Most sites will require [creating and configuring a subtheme of cu_base for the project](https://github.com/cu-uis/cu-starterkit-project/wiki/Building:Feature-Previews#theming).
+
+### Configuring DDEV to allow multiple hostname to use the the same codebase
+
+In some use cases it is more efficient to have a single codebase and hosting configuration serve the needs of multiple sites instead of maintaining multiple Pantheon instances. [Pantheon does not support true multisite configurations](https://pantheon.io/resources/drupal-multisite-vs-pantheon-upstreams), but they do support rendering and caching different versions of a site using the same containers as a backend for multiple DNS entries.
+
+To work on this locally, you need to add the DNS entries to the DDEV config.yml file.
+
+```
+additional_hostnames:
+- domain-colorado
+- domain-uccs
+- domain-ucdenver
+- domain-cuanschutz
+```
+
+Then these domains must be configured using the Domain module. Because the local DDEV version of the domain settings use a different domain that what is configured in production on Pantheon, Config Split must also be configured so that the local changes are applied to the dev, test and production versions of the domains.
