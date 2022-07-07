@@ -267,8 +267,9 @@ CU Boulder was often recognized as a top, non-agency contributor to Drupal 7. Fo
 
   * https://www.cu.edu/university-relations/style-guidelines
   * https://www.cu.edu/brand-and-identity-guidelines
+  * https://www.cu.edu/brand-and-identity-guidelines/campus-branding-sites
 
 ### Barrio and Bootstrap 5
 
-The CU D8 sites developed by ArcheType 5 still use a gulp process to generate CSS from SASS. That is documented at https://gitlab.cu.edu/ode/online-cu/-/wikis/Theming While the new, D9 build is also using a Barrio sub-theme, very little theming has been done so there is still time to evaluate different base theme options. The D9 Barrio sub-theme is utilizing Bootstrap 5, which is not completely integrated at this time. We also are using the `Drupal/simple_styleguide` module to generate the bootstrap components and patterns used, which can be seen publicly at https://online-d9-dev.cu.edu/simple-styleguide.
+The CU sites developed by ArcheType 5 still use a gulp process to generate CSS from SASS. That is documented at https://gitlab.cu.edu/ode/online-cu/-/wikis/Theming. New D9 builds use Barrio sub-themes. The D9 Barrio sub-theme and includes `drupal/simple_styleguide` module to [generate the bootstrap components and patterns](https://github.com/cu-uis/cu-starterkit-project/wiki/Building:Feature-Previews#simple-style-guide).
 
