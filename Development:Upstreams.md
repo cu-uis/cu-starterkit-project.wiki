@@ -29,6 +29,8 @@ composer.lock
 ```
 3. Save the .git/info/exclude
 
+4. If composer.lock is tracked by git before excluding it, use the git command git update-index --assume-unchanged composer.lock
+
 This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
 ### Adding Git Remotes
