@@ -56,62 +56,12 @@ This theme is a backbone type theme, which does not need to be installed but is 
 
 CU Base settings without a sub-theme should have configuration settings set for Base UIS theme.
 
-### Block/Region Setup
-
-The following is the recommended Block configuration for CU Base and a good starting point for sub-themes.
-
-* Top header
-  * Site Branding
-    * [x] Site logo
-    * [ ] Site name
-    * [ ] Site slogan
-* Top header form
-  * Search form (narrow)
-  * Help
-  * User account menu (disabled)
-* Header
-  * Site Branding
-    * [ ] Site logo
-    * [x] Site name
-    * [x] Site slogan
-* Header form
-* Primary menu
-  * Main Navigation
-* Secondary menu
-  * Secondary Menu (or whatever secondary menu you make)
-* Hero
-  * Page Title
-* Highlighted
-  * Primary admin actions
-  * Status messages
-  * Primary tabs
-  * Secondary tabs
-* Featured top
-* Breadcrumb
-  * Breadcrumbs
-* Content
-  * Main page content
-* Sidebar first
-* Sidebar second
-* Featured bottom first
-* Featured bottom second
-* Featured bottom third
-* Footer first
-* Footer second
-* Footer third
-* Footer fourth
-* Footer fifth
-  * Powered by Drupal (disabled)
-  * RSS feed (disabled)
-
 ### Sub-theming
 
-_**STILL IN DEVELOPMENT** - needs install configured with new settings_
-
-CU Base ships with a standard sub-theme starter kit located on the sub-theme folder. You can choose one of our predefined themes or use the starter kit to create a new one.
+CU Base ships with a standard sub-theme starter kit located on the sub-theme folder. You can choose one of our predefined themes or use the starter kit to create a new one. The original Barrio Bootstrap included a color selection but it has since been deprecated. Therefore it has been removed.
 
 Predefined themes:
-* CU General - generalized theme primarily for informational sites
+* CU Base - generalized theme primarily for informational sites
   * CU Bundles - Content, Media, Layout Paragraphs, Styleguide
 
 #### Creation - By Script
@@ -131,123 +81,10 @@ After generating your sub-theme, you need to do the following to complete the se
   * Update the Name and Description within `.info.yml` to match your needs.
 3. Edit /config/schema/yourname.schema.yml
   * Update label
-4. 
 
 1. Enable the Theme by navigating to the Appearance page on your site, which is located at `admin/appearance`
 2. Configure the theme by navigating to the theme settings page, which is located at `admin/appearance/settings/cu_base`
 
-#### Configuration
-
-This will walk you through the configuration of the base theme. Configure the theme by navigating to the theme settings page, which is located at `admin/appearance/settings/cu_base`
-
-Bootstrap Settings:
-
-* Layout
-  * Container
-  [ ] Fluid container
-  * Region
-    * Top header
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Top header form
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Header
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Header form
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Primary menu
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Secondary menu
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Page top
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Page bottom
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Hero
-      * [x] Clean wrapper
-      * Classes: ''
-    * Highlighted
-      * [x] Clean wrapper
-      * Classes: ''
-    * Top Header
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Featured top
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Breadcrumb
-      * [x] Clean wrapper
-      * Classes: ''
-    * Content
-      * [x] Clean wrapper
-      * Classes: ''
-    * Sidebar first
-      * [x] Clean wrapper
-      * Classes: ''
-    * Sidebar second
-      * [x] Clean wrapper
-      * Classes: ''
-    * Featured bottom first
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Featured bottom second
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Featured bottom third
-      * [ ] Clean wrapper
-      * Classes: 'row'
-    * Footer first
-      * [ ] Clean wrapper
-      * Classes: 'col-3'
-    * Footer second
-      * [ ] Clean wrapper
-      * Classes: 'col-3'
-    * Footer third
-      * [ ] Clean wrapper
-      * Classes: 'col-3'
-    * Footer fourth
-      * [ ] Clean wrapper
-      * Classes: 'col-3'
-    * Footer fifth
-      * [ ] Clean wrapper
-      * Classes: 'row bg-dark'
-  * Sidebar Position
-  * Sidebar First Layout
-  * Sidebar Second Layout
-* Components
-  * Node
-  * Buttons
-  * Images
-  * Navbar Structure
-  * Navbar Behavior
-  * Tabs (Local Tasks)
-  * Messages
-* Affix
-  * Affix Navbar Top
-  * Affix Navbar
-  * Affix Sidebar First
-  * Affix Sidebar Second
-* Scroll Spy
-* Fonts & Icons
-  * Fonts
-    * Select "Roboto Condensed, Roboto"
-  * Bootstrap Icons
-  * Icons
-* Colors
-  * System Messages
-  * Tables
-* Page Element Display
-* Logo Image
-* Favicon
-* Load Library
-  * Select "CDN"
 
 ### Admin Base
 
