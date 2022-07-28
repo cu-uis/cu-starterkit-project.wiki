@@ -76,14 +76,12 @@ chmod +x scripts/create_subtheme.sh
 ```
 
 After generating your sub-theme, you need to do the following to complete the setup:
-1. Remove the  `.EXAMPLE` extension from your `yourname.info.yml` file.
+1. Remove the  `.EXAMPLE` extension from your `yourname.info.yml` file. There may have been 2 files created so just delete one of them.
 2. Edit the file yourname.info.yml
-  * Update the Name and Description within `.info.yml` to match your needs.
+  * Update the Name and Description to match your needs.
 3. Edit /config/schema/yourname.schema.yml
   * Update label
-
-1. Enable the Theme by navigating to the Appearance page on your site, which is located at `admin/appearance`
-2. Configure the theme by navigating to the theme settings page, which is located at `admin/appearance/settings/cu_base`
+4. Enable the Theme by navigating to the Appearance page on your site, which is located at `admin/appearance`
 
 
 ### Admin Base
