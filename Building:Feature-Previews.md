@@ -50,11 +50,47 @@ Enabling the CU Media Bundle adds Drupal Media, Media Library, WebP and Responsi
 
 This section will cover installing, configuring and sub-theming for the project.
 
-The CU Base theme is based on the [Bootstrap Barrio](https://www.drupal.org/docs/contributed-themes/barrio-bootstrap-45-drupal-89-theme) theme, which is following the "so far" defined Drupal 10 theming practices. This means that it is a snapshot of the theme at the time of creation. Currently it is set to the 5.5.4 release, which will need to be manually updated with new releases.
+The CU Base theme is based on the [Bootstrap Barrio](https://www.drupal.org/docs/contributed-themes/barrio-bootstrap-45-drupal-89-theme) theme, which is following the "so far" defined Drupal 10 theming practices. This means that it is a snapshot of the theme at the time of creation. Currently it is set to the 5.5.5 release, which will need to be manually updated with new releases.
 
 This theme is a backbone type theme, which does not need to be installed but is automatically installed for a sub-theme. The CU Base theme is a UIS site theme that has basic CU branding elements. To theme your site you will either need to select one of our predefined themes or follow the sub-theming instructions below. The theme also utilizes the CU Bundles modules: Content, Media, Layout Paragraphs, Style-guide.
 
 CU Base settings without a sub-theme should have configuration settings set for Base UIS theme.
+
+***
+
+### Local Development(offline)
+
+These Barrio based themes/sub-themes utilize a CDN for the Bootstrap libraries, which is a selectable option in the theme settings. If you wish to work offline then you will need to add the libraries to your site. Follow the instructions below:
+
+1. Require the Bootstrap library in your main composer.json file: `composer require twbs/bootstrap:^5.0.0`
+2. To copy dist files into libraries folder during installation, you can add the following 2 lines of script into your main composer.json file:  
+```
+"scripts": {
+    "post-install-cmd": [
+        "@composer drupal-scaffold"
+    ],
+    "post-update-cmd": [
+        "@composer drupal-scaffold",
+        "mkdir -p web/libraries/bootstrap",
+        "cp -R vendor/twbs/bootstrap/dist web/libraries/bootstrap"
+    ]
+},
+```  
+This will maintain your bootstrap version up to date when updating via composer.
+3. Ensure you have local Bootstrap libraries added to your THEME.libraries.yml, next to your Bootstrap CDN library:
+```
+bootstrap:
+  js:
+    /libraries/bootstrap/dist/js/bootstrap.min.js: {}
+  css:
+    component:
+      /libraries/bootstrap/dist/css/bootstrap.min.css: {}
+  dependencies:
+    - core/popperjs
+```
+4. To switch between libraries you can select the option "Load Library", at the bottom of your theme settings. Here is a dated [reference] (https://www.drupal.org/docs/8/themes/barrio-bootstrap-4-drupal-89-theme/bootstrap-barrio-installation/bootstrap-libraries-load).
+
+***
 
 ### Sub-theming
 
