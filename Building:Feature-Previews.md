@@ -62,7 +62,7 @@ CU Base settings without a sub-theme should have configuration settings set for 
 
 These Barrio based themes/sub-themes utilize a CDN for the Bootstrap libraries, which is a selectable option in the theme settings. If you wish to work offline then you will need to add the libraries to your site. Follow the instructions below:
 
-> This may change once CU Base has been added from packages.
+> This may change once CU Base has been added from packagist.
 
 1. Require the Bootstrap library in your main composer.json file: `composer require twbs/bootstrap:^5.0.0`
 2. To copy dist files into libraries folder during installation, you can add the following 2 lines of script into your main composer.json file:  
