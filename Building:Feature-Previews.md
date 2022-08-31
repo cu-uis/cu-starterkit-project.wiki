@@ -76,7 +76,8 @@ These Barrio based themes/sub-themes utilize a CDN for the Bootstrap libraries, 
     ]
 },
 ```  
-This will maintain your bootstrap version up to date when updating via composer.
+> This will maintain your bootstrap version up to date when updating via composer.
+
 3. Ensure you have local Bootstrap libraries added to your THEME.libraries.yml, next to your Bootstrap CDN library:
 ```
 bootstrap:
@@ -88,7 +89,7 @@ bootstrap:
   dependencies:
     - core/popperjs
 ```
-4. To switch between libraries you can select the option "Load Library", at the bottom of your theme settings. Here is a dated [reference] (https://www.drupal.org/docs/8/themes/barrio-bootstrap-4-drupal-89-theme/bootstrap-barrio-installation/bootstrap-libraries-load).
+4. To switch between libraries you can select the option "Load Library", at the bottom of your theme settings. Here is a dated [reference](https://www.drupal.org/docs/8/themes/barrio-bootstrap-4-drupal-89-theme/bootstrap-barrio-installation/bootstrap-libraries-load).
 
 ***
 
