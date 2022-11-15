@@ -167,19 +167,19 @@ For the initial setup of the project, please be sure you have installed the nece
 
   1. Setup a local directory to hold your development repos. We will use `~/Sites/` for our purposes here.
   2. In your terminal, navigate to the directory where you keep your projects.  `cd ~/Sites`
-  3. Login to the GitLab project [online-cu-starterkit](https://gitlab.cu.edu/uis-webdev/online-cu-starterkit) and copy the Clone with SSH option from the project details navigation. `git@gitlab.cu.edu:uis-webdev/online-cu-starterkit.git`
-  4. Use the following command to clone the repository to your `~/Sites` directory. Git will create a directory as part of the clone, so you don't need to create one: `git clone git@gitlab.cu.edu:uis-webdev/online-cu-starterkit.git`
+  3. Login to the GitLab project [online.cu.edu](https://gitlab.com/universityofcolorado/uis/webapps/online.cu.edu) and copy the Clone with SSH option from the project details navigation. `git@gitlab.com:universityofcolorado/uis/webapps/online.cu.edu.git`
+  4. Use the following command to clone the repository to your `~/Sites` directory. Git will create a directory as part of the clone, so you don't need to create one: `git clone git@gitlab.com:universityofcolorado/uis/webapps/online.cu.edu.git`
      * If you run into permission problems, check your SSH key setup. If the clone starts but can't complete, confirm that you have a current version of Git.
   5. Initiate your DDEV project:
-     * `cd online-cu-starterkit`
+     * `cd online.cu.edu`
      * `ddev config` - fill out questions in the config setup
-        1. Project name: D9-online-cu
+        1. Project name: online.cu.edu
         2. Docroot location: web
         3. Project type: drupal9
      * `ddev start`
         1. If you get the `docker-compose v2` issue then either uncheck the option in your Docker desktop `Settings -> Experimental Features` and restart Docker or run `docker-compose disable-v2` in Terminal. Then re-run `ddev start`. You may be asked to power off and get updates, which is fine.
      * `composer install`
-  6. Now you can create your DDEV integration with Pantheon by following the instructions here: https://ddev.readthedocs.io/en/stable/users/providers/pantheon/. Since we are using GitLab you can skip the steps with getting the Pantheon code base (steps 5-7). In step 8 it is recommended that you create a `pantheon.yaml` for each environment appropriately such as; 'pantheon-dev.yaml, pantheon-test.yaml, pantheon-live.yaml'.
+  6. Now you can create your DDEV integration with Pantheon by following the instructions here: https://ddev.readthedocs.io/en/latest/users/providers/pantheon/. In step 7 it is recommended that you create a `pantheon.yaml` for each environment appropriately such as; 'pantheon-dev.yaml, pantheon-test.yaml, pantheon-live.yaml'.
      * Once your Pantheon files are created run `ddev restart` and then pull down the Pantheon Dev files and DB `ddev pull pantheon-dev`. You may need to run `ddev auth ssh` to connect first.
      * Now you should have a local copy of the Pantheon Dev site. Now run `ddev launch` to launch the site locally.
   7. At this stage we recommend you setup your `settings.local.php` file for debug. Here are some recommendations for adding to the file:
